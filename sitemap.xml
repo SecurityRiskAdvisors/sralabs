@@ -3,7 +3,25 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://labs.sra.io/</loc>
-    <lastmod>2026-10-05T12:00:00+00:00</lastmod>
+    <lastmod>2026-12-01T12:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://labs.sra.io/posts/gitlab-trigger-api/</loc>
+    <lastmod>2026-12-01T12:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://labs.sra.io/tags/cicd/</loc>
+    <lastmod>2026-12-01T12:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://labs.sra.io/tags/gitlab/</loc>
+    <lastmod>2026-12-01T12:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://labs.sra.io/tags/offsec/</loc>
+    <lastmod>2026-12-01T12:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://labs.sra.io/posts/</loc>
+    <lastmod>2026-12-01T12:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://labs.sra.io/tags/</loc>
+    <lastmod>2026-12-01T12:00:00+00:00</lastmod>
   </url><url>
     <loc>https://labs.sra.io/tags/ios/</loc>
     <lastmod>2026-10-05T12:00:00+00:00</lastmod>
@@ -15,12 +33,6 @@
     <lastmod>2026-10-05T12:00:00+00:00</lastmod>
   </url><url>
     <loc>https://labs.sra.io/tags/mobile-security/</loc>
-    <lastmod>2026-10-05T12:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://labs.sra.io/posts/</loc>
-    <lastmod>2026-10-05T12:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://labs.sra.io/tags/</loc>
     <lastmod>2026-10-05T12:00:00+00:00</lastmod>
   </url><url>
     <loc>https://labs.sra.io/tags/usbliter8/</loc>
@@ -83,9 +95,6 @@
     <loc>https://labs.sra.io/posts/macospasswordcracking/</loc>
     <lastmod>2026-07-14T12:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://labs.sra.io/tags/offsec/</loc>
-    <lastmod>2026-07-14T12:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://labs.sra.io/tags/passwordcracking/</loc>
     <lastmod>2026-07-14T12:00:00+00:00</lastmod>
   </url><url>
@@ -100,9 +109,6 @@
   </url><url>
     <loc>https://labs.sra.io/tags/tailscale/</loc>
     <lastmod>2026-07-07T12:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://labs.sra.io/tags/cicd/</loc>
-    <lastmod>2026-06-30T12:00:00+00:00</lastmod>
   </url><url>
     <loc>https://labs.sra.io/posts/cicd_protected_build_jobs/</loc>
     <lastmod>2026-06-30T12:00:00+00:00</lastmod>

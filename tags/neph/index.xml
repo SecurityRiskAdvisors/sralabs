@@ -46,8 +46,8 @@
 
 
   &lt;div class=&#34;collapsable-code&#34;&gt;
-    &lt;input id=&#34;734952816&#34; type=&#34;checkbox&#34;  /&gt;
-    &lt;label for=&#34;734952816&#34;&gt;
+    &lt;input id=&#34;713289456&#34; type=&#34;checkbox&#34;  /&gt;
+    &lt;label for=&#34;713289456&#34;&gt;
       &lt;span class=&#34;collapsable-code__language&#34;&gt;JSON&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__title&#34;&gt;Restricting PassRole via a Resource&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__toggle&#34; data-label-expand=&#34;Show&#34; data-label-collapse=&#34;Hide&#34;&gt;&lt;/span&gt;
@@ -73,8 +73,8 @@
 
 
   &lt;div class=&#34;collapsable-code&#34;&gt;
-    &lt;input id=&#34;837264915&#34; type=&#34;checkbox&#34;  /&gt;
-    &lt;label for=&#34;837264915&#34;&gt;
+    &lt;input id=&#34;253497168&#34; type=&#34;checkbox&#34;  /&gt;
+    &lt;label for=&#34;253497168&#34;&gt;
       &lt;span class=&#34;collapsable-code__language&#34;&gt;JSON&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__title&#34;&gt;Restricting PassRole via iam:PassedToService&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__toggle&#34; data-label-expand=&#34;Show&#34; data-label-collapse=&#34;Hide&#34;&gt;&lt;/span&gt;
@@ -104,8 +104,8 @@
 
 
   &lt;div class=&#34;collapsable-code&#34;&gt;
-    &lt;input id=&#34;582416379&#34; type=&#34;checkbox&#34;  /&gt;
-    &lt;label for=&#34;582416379&#34;&gt;
+    &lt;input id=&#34;317946528&#34; type=&#34;checkbox&#34;  /&gt;
+    &lt;label for=&#34;317946528&#34;&gt;
       &lt;span class=&#34;collapsable-code__language&#34;&gt;JSON&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__title&#34;&gt;Restricting PassRole via iam:AssociatedResourceARN&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__toggle&#34; data-label-expand=&#34;Show&#34; data-label-collapse=&#34;Hide&#34;&gt;&lt;/span&gt;
@@ -179,8 +179,8 @@
 
 
   &lt;div class=&#34;collapsable-code&#34;&gt;
-    &lt;input id=&#34;375614982&#34; type=&#34;checkbox&#34;  /&gt;
-    &lt;label for=&#34;375614982&#34;&gt;
+    &lt;input id=&#34;617295483&#34; type=&#34;checkbox&#34;  /&gt;
+    &lt;label for=&#34;617295483&#34;&gt;
       &lt;span class=&#34;collapsable-code__language&#34;&gt;python&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__title&#34;&gt;Statement walking&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__toggle&#34; data-label-expand=&#34;Show&#34; data-label-collapse=&#34;Hide&#34;&gt;&lt;/span&gt;
@@ -242,8 +242,8 @@ for result in results:
 
 
   &lt;div class=&#34;collapsable-code&#34;&gt;
-    &lt;input id=&#34;782946135&#34; type=&#34;checkbox&#34;  /&gt;
-    &lt;label for=&#34;782946135&#34;&gt;
+    &lt;input id=&#34;893475612&#34; type=&#34;checkbox&#34;  /&gt;
+    &lt;label for=&#34;893475612&#34;&gt;
       &lt;span class=&#34;collapsable-code__language&#34;&gt;JSON&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__title&#34;&gt;Trust policy&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__toggle&#34; data-label-expand=&#34;Show&#34; data-label-collapse=&#34;Hide&#34;&gt;&lt;/span&gt;
@@ -323,8 +323,8 @@ for result in results:
 
 
   &lt;div class=&#34;collapsable-code&#34;&gt;
-    &lt;input id=&#34;653491287&#34; type=&#34;checkbox&#34; checked /&gt;
-    &lt;label for=&#34;653491287&#34;&gt;
+    &lt;input id=&#34;862491573&#34; type=&#34;checkbox&#34; checked /&gt;
+    &lt;label for=&#34;862491573&#34;&gt;
       &lt;span class=&#34;collapsable-code__language&#34;&gt;python&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__title&#34;&gt;PassRole Enrichment&lt;/span&gt;
       &lt;span class=&#34;collapsable-code__toggle&#34; data-label-expand=&#34;Show&#34; data-label-collapse=&#34;Hide&#34;&gt;&lt;/span&gt;

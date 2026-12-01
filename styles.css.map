@@ -1,7 +1,7 @@
 {
 	"version": 3,
 	"file": "styles.css",
-	"sourceRoot": "/home/vsts/work/1/s",
+	"sourceRoot": "/builds/teambonecrusher/research-and-innovation/sra-labs/blogposts",
 	"sources": [
 		"css/base.scss",
 		"themes/re-terminal/assets/css/variables.scss",
